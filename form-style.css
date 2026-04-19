@@ -1,0 +1,227 @@
+/* Container Grid */
+.calc-form {
+  margin-top: 1rem;
+  animation: fadeIn 0.4s ease-in-out both;
+  background: #f9f9f9;
+  padding: 1rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+  transition: all 0.3s ease;
+}
+
+/* Input Field */
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  font-weight: bold;
+  margin-bottom: 5px;
+  font-size: 0.9rem;
+}
+
+.form-group input {
+  padding: 0.6rem;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  transition: border 0.3s;
+}
+
+.form-group input:focus {
+  border-color: #007bff;
+  outline: none;
+  background-color: #fff;
+}
+
+/* Tombol Hitung Stylish */
+.calc-form button.btn-primary {
+  background: linear-gradient(135deg, #1e88e5, #42a5f5);
+  border: none;
+  padding: 12px 24px;
+  font-size: 16px;
+  color: white;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  margin-top: 16px;
+}
+
+.calc-form button.btn-primary:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.2);
+}
+
+/* Sticky footer logic */
+body, html {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+}
+
+main, .form-section {
+  flex: 1;
+}
+
+/* Optional: smoother section appearance */
+.form-wrapper {
+  background: #f9f9f9;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+/* Hasil */
+.calc-result {
+  margin-top: 1.5rem;
+  padding: 1rem;
+  background: #e9f7ef;
+  border-left: 6px solid #2ecc71;
+  border-radius: 10px;
+  animation: fadeInUp 0.3s ease-in-out both;
+}
+
+.calc-result h4 {
+  margin-bottom: 0.5rem;
+  color: #2e7d32;
+}
+
+/* Animasi */
+@keyframes fadeIn {
+  0% { opacity: 0; transform: translateY(-10px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInUp {
+  0% { opacity: 0; transform: translateY(15px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+/* Tombol sekunder (Simpan Hasil) */
+button.btn-secondary {
+  background: #28a745;
+  color: white;
+  padding: 10px 20px;
+  font-size: 15px;
+  margin-top: 12px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+button.btn-secondary:hover {
+  background-color: #1e7e34;
+  transform: scale(1.03);
+}
+
+/* Responsif di layar kecil */
+@media (max-width: 480px) {
+  button.btn-primary, button.btn-secondary {
+    width: 100%;
+    font-size: 16px;
+  }
+}
+.btn-primary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+  background-color: #00a88c;
+  color: #fff;
+}
+
+.after-table-info {
+  margin-top: 3rem;
+  background: #ffffff;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.05);
+  text-align: center;
+}
+
+.after-table-info h3 {
+  color: #2d3436;
+  font-size: 1.4rem;
+  margin-bottom: 1rem;
+}
+
+.after-table-info p {
+  color: #555;
+  max-width: 700px;
+  margin: 0 auto 2rem auto;
+}
+
+.info-grid {
+  display: flex;
+  gap: 1.5rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.info-card {
+  background: #f5f6fa;
+  padding: 1.2rem;
+  border-radius: 10px;
+  flex: 1 1 250px;
+  max-width: 300px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+  text-align: center;
+}
+
+.info-card i {
+  font-size: 2rem;
+  color: #00b894;
+  margin-bottom: 0.5rem;
+}
+
+.info-card h4 {
+  margin: 0.5rem 0;
+  color: #2d3436;
+}
+
+.info-card p {
+  color: #555;
+  font-size: 0.95rem;
+}
+.fitur-gambar {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.fitur-gambar img {
+  max-width: 100%;
+  max-height: 300px;
+  cursor: zoom-in;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+/* Fullscreen viewer */
+#image-popup {
+  display: none;
+  position: fixed;
+  top: 0; left: 0;
+  width: 100vw; height: 100vh;
+  background: rgba(0,0,0,0.8);
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+#image-popup img {
+  max-width: 90%;
+  max-height: 90%;
+  border-radius: 12px;
+}

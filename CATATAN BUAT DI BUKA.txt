@@ -1,0 +1,5 @@
+yen meh run kudu di impor sik database xamp nya 
+
+abis itu run di browser :
+
+http://localhost/RPL%20PROJEK%202/register.php
